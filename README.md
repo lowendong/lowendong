@@ -8,9 +8,9 @@
   <a href="https://www.linkedin.com/in/lowendong/">
     <img src="https://img.shields.io/badge/LinkedIn-Low%20En%20Dong-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:ledlow0405@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+  <a href="mailto:lowendong@gmail.com">
+  <img src="https://img.shields.io/badge/Email-lowendong%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
   <a href="https://github.com/lowendong">
     <img src="https://img.shields.io/badge/GitHub-lowendong-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
